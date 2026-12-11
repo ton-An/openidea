@@ -131,6 +131,7 @@ export function activate(): () => void {
         if (phoneServes("agent_subscribe") || phoneServes("agent_subscribe_mobile")) await connect(signal);
       },
     }),
+    installReadAloud(),
     registerRunningAgentTasksProvider({
       running: activeAgentTasks,
       setAutoResumeOnce,
@@ -281,6 +282,10 @@ export function activate(): () => void {
         }),
       // Tabs of tasks deleted meanwhile are closed when the tasks load (`connect`).
       restorable: true,
+      rename: (input, title) => {
+        const task = (input.data as { task?: string } | undefined)?.task;
+        if (task) return commitSessionTitle(task, title);
+      },
       canNavigate: (input, open) => {
         if (open) return true;
         const task = (input.data as { task?: string } | undefined)?.task;

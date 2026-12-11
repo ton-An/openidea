@@ -81,6 +81,7 @@ import {
   useAgents,
 } from "./store";
 import { TaskStatusMark } from "./TaskStatusMark";
+import { useSwarms } from "./swarm";
 import {
   commitComparisonTitle,
   commitSessionTitle,

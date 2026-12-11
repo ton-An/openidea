@@ -13716,5 +13716,6 @@
   "Add URL…": "添加 URL…",
   "Discard Repository Location": "移除仓库位置",
   "Add a Subversion repository URL to browse its contents": "添加 Subversion 仓库 URL 以浏览其内容",
-  "Add Repository URL…": "添加仓库 URL…"
+  "Add Repository URL…": "添加仓库 URL…",
+  "Example": "示例"
 }

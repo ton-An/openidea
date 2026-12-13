@@ -396,6 +396,8 @@
   "# OpenIDEA project settings and run configurations": "# OpenIDEA project settings and run configurations",
   "Choose an editable text .worktreeinclude file": "Choose an editable text .worktreeinclude file",
   "Could not open .worktreeinclude": "Could not open .worktreeinclude",
+  "Could not open the task": "Could not open the task",
+  "The task's project opened, but its conversation is not available yet. Try opening it again.": "The task's project opened, but its conversation is not available yet. Try opening it again.",
   "Could not update .worktreeinclude": "Could not update .worktreeinclude",
   "Could not update version control for the moved files": "Could not update version control for the moved files",
   "File is read-only": "File is read-only",

@@ -347,6 +347,8 @@
   "# OpenIDEA project settings and run configurations": "# OpenIDEA 项目设置和运行配置",
   "Choose an editable text .worktreeinclude file": "请选择可编辑的 .worktreeinclude 文本文件",
   "Could not open .worktreeinclude": "无法打开 .worktreeinclude",
+  "Could not open the task": "无法打开任务",
+  "The task's project opened, but its conversation is not available yet. Try opening it again.": "任务的项目已打开，但对话尚不可用。请重试。",
   "Could not update .worktreeinclude": "无法更新 .worktreeinclude",
   "Could not update version control for the moved files": "无法为移动的文件更新版本控制",
   "File is read-only": "文件为只读",

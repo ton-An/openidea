@@ -43,6 +43,7 @@ jobs:
         shell: bash
         run: rm -f mobile/tauri.conf.json
       - name: Build
+        shell: bash
         run: pnpm exec tauri build --target ${{ matrix.target }} --config '{"bundle":{"createUpdaterArtifacts":false}}'
       - uses: actions/upload-artifact@v4
         with:

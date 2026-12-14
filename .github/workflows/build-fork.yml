@@ -43,7 +43,7 @@ jobs:
         shell: bash
         run: rm -f mobile/tauri.conf.json
       - name: Build
-        run: pnpm exec tauri build --target ${{ matrix.target }}
+        run: pnpm exec tauri build --target ${{ matrix.target }} --config '{"bundle":{"createUpdaterArtifacts":false}}'
       - uses: actions/upload-artifact@v4
         with:
           name: openidea-${{ matrix.target }}
